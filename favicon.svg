@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#173f32"/>
+  <rect x="18" y="18" width="476" height="476" rx="98" fill="none" stroke="#e9e1c9" stroke-opacity=".28" stroke-width="8"/>
+  <path d="M365 104a166 166 0 0 0-224 38" fill="none" stroke="#c9473d" stroke-width="24" stroke-linecap="round"/>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="800" letter-spacing="-12" fill="#f2ead6">SCG</text>
+  <path d="M354 346h54" stroke="#c9473d" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="426" cy="346" r="9" fill="#c9473d"/>
+</svg>
