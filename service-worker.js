@@ -1,8 +1,15 @@
-const CACHE_NAME = 'scg-site-v1';
+const CACHE_NAME = 'scg-site-v2';
 const APP_SHELL = [
   './',
   './index.html',
   './style.css',
+  './service-pages.css',
+  './event-planning-akure.html',
+  './website-design-akure.html',
+  './graphics-design-akure.html',
+  './photography-videography-akure.html',
+  './social-media-management-akure.html',
+  './digital-technology-solutions-akure.html',
   './script.js',
   './manifest.json',
   './favicon.png',
